@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bb52771c-ba85-4055-ad01-45fbdea6a9f0",
+    "title": "System Update",
+    "message": "Dashboard MVP is now live and ready for action!",
+    "severity": "info",
+    "created_at": "2025-12-18T00:46:35.150Z",
+    "read": false
+  },
+  {
+    "id": "aa900554-8b82-4950-8810-15b64756c6b7",
+    "title": "Weather Alert",
+    "message": "Heavy rain expected tomorrow. Consider bringing an umbrella.",
+    "severity": "warning",
+    "created_at": "2025-12-18T00:46:39.050Z",
+    "read": false
+  },
+  {
+    "id": "9e67bcb8-7734-4586-95d4-946721e1af6e",
+    "title": "Server Down",
+    "message": "Production database connection lost. Immediate attention required!",
+    "severity": "critical",
+    "created_at": "2025-12-18T00:46:42.599Z",
+    "read": false
+  }
+]

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Navigation -->
+    <nav class="nav">
+      <button class="nav-btn" id="prev-btn" aria-label="Previous screen">‹</button>
+      <span class="nav-indicator">
+        <span id="current-screen">1</span> / <span id="total-screens">3</span>
+      </span>
+      <button class="nav-btn" id="next-btn" aria-label="Next screen">›</button>
+    </nav>
+
+    <!-- Slideshow Container -->
+    <main class="slideshow">
+      <!-- Screen 1: Notifications -->
+      <section class="screen active" id="screen-notifications">
+        <header class="screen-header">
+          <h1>Notifications</h1>
+          <span class="notification-count" id="notification-count">0 alerts</span>
+        </header>
+        <div class="notifications-list" id="notifications-list">
+          <!-- Notifications will be rendered here -->
+        </div>
+        <div class="empty-state" id="empty-state">
+          <div class="empty-icon">○</div>
+          <p>No notifications</p>
+        </div>
+      </section>
+
+      <!-- Screen 2: Weather (Placeholder) -->
+      <section class="screen" id="screen-weather">
+        <header class="screen-header">
+          <h1>Weather</h1>
+        </header>
+        <div class="placeholder">
+          <div class="placeholder-icon">◐</div>
+          <p>Coming Soon</p>
+          <span class="placeholder-hint">Weather integration in progress</span>
+        </div>
+      </section>
+
+      <!-- Screen 3: GitHub (Placeholder) -->
+      <section class="screen" id="screen-github">
+        <header class="screen-header">
+          <h1>GitHub</h1>
+        </header>
+        <div class="placeholder">
+          <div class="placeholder-icon">◈</div>
+          <p>Coming Soon</p>
+          <span class="placeholder-hint">GitHub activity feed in progress</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
